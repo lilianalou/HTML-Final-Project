@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Liliana Wright</title>
+    <link rel="stylesheet" href="styles/resume.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #1a3a2a 0%, #0f2818 100%);
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #2d5a3d 0%, #1a3a2a 50%, #0f2818 100%);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            border: 2px solid #d4af37;
+        }
+        h1 {
+            color: #d4af37;
+            margin-bottom: 10px;
+            font-size: 2em;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            color: #a0a099;
+            margin-bottom: 40px;
+            font-size: 18px;
+        }
+        .nav-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+        .nav-button {
+            background-color: #d4af37;
+            color: #0f2818;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        .nav-button:hover {
+            background-color: #f0f0e8;
+            transform: scale(1.05);
+        }
+        .welcome-content {
+            text-align: left;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+        .welcome-content h2 {
+            color: #d4af37;
+            letter-spacing: 1px;
+        }
+        .welcome-content p {
+            color: #ffffff !important;
+            margin: 15px 0;
+        }
+        .video-wrapper {
+            margin-top: 30px;
+            text-align: left;
+            color: #ffffff;
+        }
+        .video-wrapper h2 {
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+        .video-embed {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 2px solid #d4af37;
+            background: #000;
+        }
+        .video-embed iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .video-wrapper p {
+            color: #a0a099;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+        .video-wrapper a {
+            color: #d4af37;
+            text-decoration: none;
+        }
+        .video-wrapper a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Liliana Wright's Portfolio</h1>
+        <p class="subtitle">Global Supply Chain Management | BYU Marriott School of Business</p>
+        
+        <div class="nav-buttons">
+            <a href="index.html" class="nav-button">Home</a>
+            <a href="resume.html" class="nav-button">Resume</a>
+            <a href="personal.html" class="nav-button">Personal</a>
+            <a href="wimbledon_tennis_pong (2).html" class="nav-button">Wimbledon Pong</a>
+        </div>
+
+        <div class="welcome-content">
+            <h2>About This Portfolio</h2>
+            <p>
+                Hi! I'm Liliana Wright, a student at Brigham Young University's Marriott School of Business, 
+                pursuing a degree in Global Supply Chain Management. This portfolio showcases my projects and 
+                personal interests.
+            </p>
+            <p>
+                Explore the pages above to view my resume, learn about my personal interests, and play 
+                an interactive Wimbledon-themed Pong game!
+            </p>
+        </div>
+
+        <div class="video-wrapper">
+            <h2>Featured Introduction</h2>
+            <div class="video-embed">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/KruaeQKyIis" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
